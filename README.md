@@ -1,68 +1,85 @@
-<p align="center">
-  <img src="https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/blob/main/linuxbanner.png" alt="Linux Basics to Advanced" width="100%">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/main/linuxbanner.png" width="100%" alt="Linux Tutorial Banner - Beginner to Advanced Linux Commands, Shell Scripting, System Administration Guide">
+
+<h1>🐧 Linux Basics to Advanced: Complete Commands, Scripting, System Administration Guide</h1>
+
+<p>
+  <b>Ultimate Linux Tutorial Repository for Beginners to Pros</b><br>
+  <i>Master Linux commands, shell scripting, system administration, networking, and security with step-by-step tutorials, cheatsheets, and real-world projects. Ideal for DevOps, sysadmins, cybersecurity professionals, and Linux certification prep (RHCE, LFCS).</i>
 </p>
 
-# 🐧 Linux Basics to Advanced – Complete Commands, Scripting & System Administration Guide
+<a href="https://maheshshukla1.github.io/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/"><img src="https://img.shields.io/badge/View%20Live%20Guide-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="View Live Linux Tutorial Guide"></a>
+<a href="https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/stargazers"><img src="https://img.shields.io/github/stars/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=for-the-badge&color=yellow" alt="Star Linux Tutorial Repo"></a>
+<a href="https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/network/members"><img src="https://img.shields.io/github/forks/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=for-the-badge&color=orange" alt="Fork Linux Commands Cheatsheet Repo"></a>
+<a href="https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/graphs/contributors"><img src="https://img.shields.io/github/contributors/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=for-the-badge&color=green" alt="Contributors to Linux Scripting Guide"></a>
+<a href="https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/issues"><img src="https://img.shields.io/github/issues/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=for-the-badge&color=red" alt="Open Issues in Linux System Administration Tutorial"></a>
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=social)](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/stargazers)
-[![License](https://img.shields.io/github/license/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide)](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/blob/main/LICENSE)
-[![Last Commit](https://img.shields.io/github/last-commit/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide)](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/commits/main)
+</div>
 
-> **The ultimate Linux learning hub** – From **command line basics** to **advanced system administration, networking, shell scripting, and security**.
-> Designed for **beginners, system administrators, DevOps engineers, cybersecurity professionals**, and anyone who wants to master Linux in real-world scenarios.
+![GitHub License](https://img.shields.io/github/license/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?color=blue&style=flat-square)
+![GitHub Stars](https://img.shields.io/github/stars/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide?style=flat-square)
+
+---
+
+Master **Linux commands tutorial**, **shell scripting guide**, **system administration tutorial**, **Linux networking basics**, and **Linux security best practices** from beginner to advanced. This repository is your comprehensive resource for learning Linux with hands-on examples, cheatsheets, and projects for DevOps, sysadmins, and cybersecurity professionals.
+
+> Perfect for **Linux certification prep** (RHCE, LFCS), job interviews, and real-world tasks like automation, monitoring, and hardening.
 
 ---
 
 ## 📌 Table of Contents
 
-<details>
-<summary>Click to expand Table of Contents</summary>
-
-* [Why This Repository is Top 0 1](#why-this-repository-is-top-0-1)
-* [Quick Access Wiki Guides](#quick-access-wiki-guides)
-* [Repository Contents](#repository-contents)
-
-  * [Beginner to Intermediate](#beginner-to-intermediate)
-  * [Advanced Topics](#advanced-topics)
-* [Getting Started](#getting-started)
-* [Quick Start Tips](#quick-start-tips)
-* [Learning Strategy](#learning-strategy)
-* [Recommended Tools](#recommended-tools)
-* [Features That Make This Repo World-Class](#features-that-make-this-repo-world-class)
-* [Next Steps](#next-steps)
-* [Contributions and Community](#contributions-and-community)
-* [Useful Links](#useful-links)
-
-</details>
+- [Why This Repository?](#why-this-repository)
+- [Quick Access Wiki Guides](#quick-access-wiki-guides)
+- [Repository Contents](#repository-contents)
+  - [Beginner to Intermediate](#beginner-to-intermediate)
+  - [Advanced Topics](#advanced-topics)
+- [Getting Started](#getting-started)
+- [Quick Start Tips](#quick-start-tips)
+- [Learning Strategy](#learning-strategy)
+- [Recommended Tools](#recommended-tools)
+- [Features](#features)
+- [Next Steps](#next-steps)
+- [FAQ](#faq)
+- [Getting Help & Community](#getting-help--community)
+- [Contributions](#contributions)
+- [License](#license)
+- [Useful Links](#useful-links)
 
 ---
 
-## Why This Repository is Top 0 1
+## Why This Repository?
 
-* ✅ **Structured Learning Path** – Beginner to Intermediate to Advanced
-* ✅ **Hands-on & Practical** – Scripts, exercises, and real-world examples
-* ✅ **Job-Ready Content** – Prepares for DevOps, SysAdmin, Security & Linux certifications
-* ✅ **SEO-Optimized & Discoverable** – Designed to be referenced in tutorials, guides, and study materials
-* ✅ **Regularly Updated** – Keeps up with latest Linux distributions & tools
-* ✅ **Professional Layout** – Wiki links, diagrams, and modular content
+This repo is designed to help you master Linux from basics to advanced, focusing on practical skills for real-world use. Whether you're a beginner learning Linux commands or a pro diving into shell scripting and system administration, you'll find structured, easy-to-follow content.
 
+✅ **Practical Focus**: 100+ commands, 50+ scripts, real-world projects.  
+✅ **Structured Path**: Beginner tutorials to advanced guides.  
+✅ **Job-Ready**: Prepares for DevOps, sysadmin, cybersecurity roles.  
+✅ **Free & Updated**: MIT licensed, regular updates for latest distributions.  
+✅ **Engaging**: Cheatsheets, GIFs, examples for better learning.
 ---
 
 ## Quick Access Wiki Guides
 
-### 1. Introduction and Fundamentals
+### Fundamentals
 
-* [Introduction to Linux OS & Distributions](https://github.com/MaheshShukla1/Linux-Fundamentals/wiki/Introduction-to-Linux-Operating-System)
-* [Linux Directory Structure](https://github.com/MaheshShukla1/Linux-Basic-to-Advanced-Notes/wiki/Linux-Directory-Structure)
-* [Linux File Hierarchy FHS Explained](https://github.com/MaheshShukla1/Linux-Basic-to-Advanced-Notes/wiki/Linux-File-Hierarchy%3A-Understanding-the-FHS-for-Unix%E2%80%90like-Systems)
-* [Linux File Systems Layers Characteristics and Implementations](https://github.com/MaheshShukla1/Linux-Basic-to-Advanced-Notes/wiki/Ultimate-Guide-to-Linux-File-Systems%3A-Layers%2C-Characteristics%2C-and-Implementations)
+- [Introduction to Linux OS & Distributions](./wiki/Introduction-to-Linux-Operating-System)
+- [Linux Directory Structure](./wiki/Linux-Directory-Structure)
+- [Linux File Hierarchy (FHS)](./wiki/Linux-File-Hierarchy-Understanding-the-FHS-for-Unix-like-Systems)
+- [Linux File Systems Layers & Implementations](./wiki/Ultimate-Guide-to-Linux-File-Systems-Layers-Characteristics-and-Implementations)
 
-### 2. Core Commands and Cheatsheets
+### Commands & Scripting
 
-* [Linux Basics Commands](https://github.com/MaheshShukla1/Linux-Fundamentals/wiki/Linux-Bassics-Command)
-* [Linux Cheatsheet Quick Reference](https://github.com/MaheshShukla1/Linux-Fundamentals/wiki/Linux%E2%80%90cheatsheet)
-* [Linux Find Command Ultimate Guide](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/wiki/Ultimate-Linux-Find-Command-Cheatsheet)
-* [Shell Scripting Masterclass Complete Linux Automation Guide](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/wiki/Shell-Scripting-Masterclass-%F0%9F%8C%9F)
+- [Linux Basic Commands](./wiki/Linux-Basic-Commands)
+- [Linux Cheatsheet Quick Reference](./wiki/Linux-Cheatsheet-Quick-Reference)
+- [Ultimate Linux Find Command Cheatsheet](./wiki/Ultimate-Linux-Find-Command-Cheatsheet)
+- [Shell Scripting Masterclass](./wiki/Shell-Scripting-Masterclass)
+
+**Demo GIF: Basic Linux Commands**  
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Linux Commands Demo GIF - Animated Tutorial on Basic Linux Commands" width="600">
 
 ---
 
@@ -70,110 +87,139 @@
 
 ### Beginner to Intermediate
 
-<details>
-<summary>Click to expand</summary>
-
-* **Command Line Navigation**: `cd`, `ls`, `pwd`, `tree`
-* **File & Directory Management**: `cp`, `mv`, `rm`, `mkdir`, `find`, `touch`
-* **Permissions & Ownership**: `chmod`, `chown`, `chgrp`
-* **User & Group Management**: `useradd`, `usermod`, `groupadd`
-* **Package Management**: `apt`, `yum`, `dnf`, `zypper`
-
-</details>
+- **Navigation**: `cd`, `ls`, `pwd`, `tree` – Essential commands tutorial.
+- **File Management**: `cp`, `mv`, `rm`, `mkdir`, `find`, `touch` – File handling guide.
+- **Permissions**: `chmod`, `chown`, `chgrp` – Permissions tutorial with examples.
+- **User Management**: `useradd`, `usermod`, `groupadd` – User management cheatsheet.
+- **Package Management**: `apt`, `yum`, `dnf`, `zypper` – Package manager tutorial.
 
 ### Advanced Topics
 
-<details>
-<summary>Click to expand</summary>
-
-* **Shell Scripting** – Variables, loops, conditionals, functions, arrays, I/O, file handling, automation
-* **System Administration** – Services, daemons, logging, monitoring, cron jobs
-* **Networking** – TCP/IP, DNS, routing, firewall, SSH, port management
-* **Security** – File permissions, SELinux, firewall hardening, backups, auditing
-
-</details>
+- **Shell Scripting**: Variables, loops, functions, I/O – Full scripting tutorial.
+- **System Administration**: Services, logging, monitoring, cron – Sysadmin best practices.
+- **Networking**: TCP/IP, DNS, firewall, SSH – Networking tutorial.
+- **Security**: Permissions, SELinux, hardening, backups – Security guide.
 
 ---
 
 ## Getting Started
 
-Clone the repository:
+1. Install Linux (Ubuntu recommended):
+   - Download from [Ubuntu.com](https://ubuntu.com/download).
+2. Clone the repo:
+   
+   ```bash
+   git clone https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide.git
+   cd Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide
+   ```
 
-```bash
-git clone https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide.git
-cd Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide
-```
+---
+
+
+3. Explore Wiki guides or run scripts in a terminal.
 
 ---
 
 ## Quick Start Tips
 
-* Explore the **Wiki guides** first for structured learning
-* Practice **commands in a terminal** or sandbox VM
-* Follow the **Shell Scripting Masterclass** for automation skills
-* Apply scripts to **real-world scenarios** (backups, monitoring, system audits)
+- Open terminal: Ctrl + Alt + T.
+- List files: ls -la.
+- Command help: man <command> (e.g., man ls).
+- Practice in VM: Use VirtualBox to avoid risks.
+- Start simple: Basics before advanced scripting.
 
 ---
 
 ## Learning Strategy
 
-<details> <summary>Click to expand Learning Strategy</summary>
-
-1. **Start with the Basics** – Terminal navigation, files, directories
-2. **Understand Permissions & Users** – Linux security fundamentals
-3. **Learn Shell Scripting Gradually** – Start simple → automation → complex scripts
-4. **Practice Daily** – Every command should be tested in a VM or sandbox
-5. **Apply Real-World Use Cases** – Backups, monitoring, log parsing, cron jobs
-6. **Expand Knowledge** – Networking & Security, System Administration
-7. **Document Everything** – Notes, scripts, README updates
-
-</details>
+1. **Basics**: Learn navigation and file management.
+2. **Permissions**: Understand security fundamentals.
+3. **Scripting**: Build from simple to complex scripts.
+4. **Practice Daily**: Test commands in sandbox.
+5. **Apply**: Do projects like backups, monitoring.
+6. **Advanced**: Networking and security.
+7. **Document**: Take notes, customize scripts.
 
 ---
 
 ## Recommended Tools
 
-* **Terminal / Shell**: Bash, Zsh
-* **Text Editors**: Vim, Nano, VS Code
-* **Virtualization**: VirtualBox, VMware, Docker
-* **Monitoring Tools**: htop, nmon, netstat, tcpdump
-* **Backup & Automation**: cron, rsync, tar, gzip
+- **Shell**: Bash, Zsh.
+- **Editors**: Vim, Nano, VS Code.
+- **Virtualization**: VirtualBox, Docker.
+- **Monitoring**: htop, netstat, tcpdump.
+- **Backup**: cron, rsync, tar.
 
 ---
 
-## Features That Make This Repo World-Class
+## Features
 
-<details> <summary>Click to expand Features</summary>
-
-* Fully linked **Wiki guides**
-* **Practical scripts** for automation & administration
-* Clickable tables of contents in **Wiki & README**
-* **High-quality images, diagrams, and ASCII visuals**
-* Step-by-step **learning approach**
-* SEO-friendly **titles, headings, and keywords**
-* Ideal for **career growth & certifications**
-
-</details>
+- **Linked Wiki Guides**: Easy navigation.
+- **Practical Scripts**: Ready-to-run examples.
+- **Visuals**: GIFs, diagrams.
+- **Step-by-Step**: Beginner-friendly.
+- **SEO-Optimized**: For "linux commands tutorial" searches.
+- **Viral Elements**: Badges, stats.
+- **Community**: Open contributions.
 
 ---
 
 ## Next Steps
 
-1. Start with **Introduction & Fundamentals Wiki**
-2. Move to **Linux Commands & Cheatsheets**
-3. Follow the **Shell Scripting Masterclass Wiki**
-4. Apply what you learn with **practical projects and scripts**
+1. Start with Fundamentals Wiki.
+2. Use Commands Cheatsheet.
+3. Follow Scripting Masterclass.
+4. Build projects.
+5. Contribute.
 
 ---
 
-## Contributions and Community
+## FAQ
 
-* Add **new scripts or guides**
-* Improve **existing tutorials**
-* Share **real-world use cases**
+- **What is Linux?** Open-source OS kernel. See Introduction Wiki.
+- **Installation?** VM or dual-boot. See Getting Started.
+- **Shell scripting?** Automation with Bash. See Masterclass Wiki.
+- **Linux vs Windows?** Linux is secure, free for servers. See File Hierarchy Wiki.
+
+Open an issue for more!
+
+---
+
+## Getting Help & Community
+
+- **Questions?** Open an [issue](https://github.com/MaheshShukla1/Linux-Basics-to-Advanced-Complete-Commands-Scripting-System-Administration-Guide/issues).
+- **LinkedIn**: [Mahesh Shukla](https://www.linkedin.com/in/mahesh-shukla).
+- **Discussions**: Share tips in issues/PRs.
+
+---
+
+## Contributions
+
+Improve this guide:
+
+1. Fork the repo.
+2. Branch: git checkout -b feature/new-guide.
+3. Add content.
+4. Commit: git commit -m "Add Linux networking tutorial".
+5. Push: git push origin feature/new-guide.
+6. PR.
+
+Add examples/GIFs!
+
+---
+
+## License
+
+MIT License – free to use/modify.
 
 ---
 
 ## Useful Links
 
-* [Linux Wiki Index](https://github.com/MaheshShukla1/Linux-Fundamentals/wiki?utm_source=chatgpt.com)
+- [Linux Kernel](https://kernel.org).
+- [Ubuntu Tutorials](https://ubuntu.com/tutorials).
+- [freeCodeCamp Linux](https://www.freecodecamp.org/learn/the-linux-command-line/).
+- [Bash Manual](https://www.gnu.org/software/bash/manual/).
+- [Linux Journey](https://linuxjourney.com).
+
+Thanks for visiting! Star and share this Linux tutorial. Master Linux today! 🚀
